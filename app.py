@@ -3,9 +3,18 @@ app = Flask(__name__)
 @app.route('/')
 def home():
     return "EMI app"
-@app.route('/user register for us')
-def register();
-return "user registered successfully"
+@app.route("/borrower")
+def borrower():
+    return "borrower"
+@app.route("/repayment/edit")
+def repayment():
+    return "repayment"
+@app.route("/default")
+def default():
+    return "defaut"
+@app.route('/')
+def profile_b():
+    return "profile_borrower"
 if __name__ == ' main ':
-    app.run(debug =True)
+    app.run(debug = True)
     
