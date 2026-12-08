@@ -9,7 +9,7 @@ def borrower():
 @app.route("/repayment/edit")
 def repayment():
     return "repayment"
-@app.route("/default")
+@app.route("/default/edit")
 def default():
     return "defaut"
 @app.route('/')
