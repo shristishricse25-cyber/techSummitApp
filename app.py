@@ -11,7 +11,7 @@ def repayment():
     return "repayment"
 @app.route("/default/edit")
 def default():
-    return "defaut"
+    return "defaut/edit"
 @app.route('/')
 def profile_b():
     return "profile_borrow"
