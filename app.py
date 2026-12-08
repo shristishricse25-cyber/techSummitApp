@@ -3,7 +3,7 @@ app = Flask(__name__)
 @app.route('/')
 def home():
     return "EMI app"
-@app.route("/borrower")
+@app.route("/borrower/edit")
 def borrower():
     return "borrower"
 @app.route("/repayment/edit")
