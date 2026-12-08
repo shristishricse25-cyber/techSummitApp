@@ -14,7 +14,7 @@ def default():
     return "defaut"
 @app.route('/')
 def profile_b():
-    return "profile_borrower"
+    return "profile_borrow"
 if __name__ == ' main ':
     app.run(debug = True)
     
